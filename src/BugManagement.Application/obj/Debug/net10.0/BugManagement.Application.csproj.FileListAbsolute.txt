@@ -1,0 +1,15 @@
+E:\Interview Project\BugManagement\src\BugManagement.Application\bin\Debug\net10.0\BugManagement.Application.deps.json
+E:\Interview Project\BugManagement\src\BugManagement.Application\bin\Debug\net10.0\BugManagement.Application.dll
+E:\Interview Project\BugManagement\src\BugManagement.Application\bin\Debug\net10.0\BugManagement.Application.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Application\bin\Debug\net10.0\BugManagement.Domain.dll
+E:\Interview Project\BugManagement\src\BugManagement.Application\bin\Debug\net10.0\BugManagement.Domain.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.csproj.AssemblyReference.cache
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.AssemblyInfoInputs.cache
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.AssemblyInfo.cs
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.csproj.CoreCompileInputs.cache
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManag.43CD0A2E.Up2Date
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.dll
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\refint\BugManagement.Application.dll
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\BugManagement.Application.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Application\obj\Debug\net10.0\ref\BugManagement.Application.dll

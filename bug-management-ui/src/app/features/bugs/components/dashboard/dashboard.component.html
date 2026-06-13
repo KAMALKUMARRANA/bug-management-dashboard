@@ -1,0 +1,37 @@
+<div class="dashboard">
+  <div class="dashboard-header">
+    <h1>🐛 Bug Management Dashboard</h1>
+    <a routerLink="/bugs/new" class="btn btn-primary">+ Report Bug</a>
+  </div>
+
+  <!-- Skeleton loader -->
+  <div class="cards-grid" *ngIf="!summary">
+    <div class="card skeleton" *ngFor="let i of [1,2,3,4,5,6]"></div>
+  </div>
+
+  <!-- Summary cards -->
+  <div class="cards-grid" *ngIf="summary">
+    <div class="card total-card">
+      <span class="card-icon">📋</span>
+      <span class="card-count">{{ summary.total }}</span>
+      <span class="card-label">Total Bugs</span>
+    </div>
+    <div
+      *ngFor="let card of statusCards"
+      class="card status-card"
+      [ngClass]="card.colorClass"
+    >
+      <span class="card-icon">{{ card.icon }}</span>
+      <span class="card-count">{{ card.count }}</span>
+      <span class="card-label">{{ card.label }}</span>
+    </div>
+  </div>
+
+  <div class="section-link">
+    <h2>Quick Actions</h2>
+    <div class="action-links">
+      <a routerLink="/bugs" class="btn btn-outline">View All Bugs →</a>
+      <a routerLink="/bugs/new" class="btn btn-primary">+ Report New Bug</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "GDCXCqKqMmU=",
+  "success": true,
+  "projectFilePath": "E:\\Interview Project\\BugManagement\\src\\BugManagement.Application\\BugManagement.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kamal Kumar Rana\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
+    "C:\\Users\\Kamal Kumar Rana\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512",
+    "C:\\Users\\Kamal Kumar Rana\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.9\\microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

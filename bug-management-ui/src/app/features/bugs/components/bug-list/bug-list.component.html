@@ -1,0 +1,60 @@
+<div class="bug-list">
+  <div class="list-header">
+    <h2>All Bugs</h2>
+    <a routerLink="/bugs/new" class="btn btn-primary">+ Report Bug</a>
+  </div>
+
+  <div class="list-toolbar">
+    <input
+      type="text"
+      placeholder="Search by title or reporter..."
+      [(ngModel)]="searchTerm"
+      (input)="applySearch()"
+      class="search-input"
+    />
+    <select [(ngModel)]="selectedStatus" (change)="loadBugs()" class="status-filter">
+      <option [ngValue]="null">All Statuses</option>
+      <option *ngFor="let s of statusOptions" [ngValue]="s.id">{{ s.label }}</option>
+    </select>
+  </div>
+
+  <div *ngIf="loading" class="loading-state">Loading bugs...</div>
+
+  <div *ngIf="!loading && filtered.length === 0" class="empty-state">
+    <p>No bugs found. <a routerLink="/bugs/new">Report the first one →</a></p>
+  </div>
+
+  <div class="table-wrapper" *ngIf="!loading && filtered.length > 0">
+    <table class="bug-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Title</th>
+          <th>Reported By</th>
+          <th>Assigned To</th>
+          <th>Status</th>
+          <th>Created</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let bug of filtered">
+          <td>{{ bug.id }}</td>
+          <td class="title-cell">{{ bug.title }}</td>
+          <td>{{ bug.reportedBy }}</td>
+          <td>{{ bug.assignedTo || '—' }}</td>
+          <td>
+            <span class="badge" [ngClass]="getBadgeClass(bug.statusId)">
+              {{ bug.status }}
+            </span>
+          </td>
+          <td>{{ bug.createdAt | date: 'dd MMM yyyy' }}</td>
+          <td class="actions-cell">
+            <a [routerLink]="['/bugs/edit', bug.id]" class="btn btn-sm btn-outline">Edit</a>
+            <button class="btn btn-sm btn-danger" (click)="confirmDelete(bug)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

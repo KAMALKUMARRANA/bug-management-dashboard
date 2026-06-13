@@ -1,0 +1,22 @@
+.form-container {
+  max-width: 700px; margin: 0 auto; background: #fff;
+  border-radius: 10px; padding: 2rem; box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+.form-header { margin-bottom: 1.5rem; }
+.back-link { font-size: .85rem; color: #6c757d; text-decoration: none; display: block; margin-bottom: .5rem; }
+.back-link:hover { color: #1a1d23; }
+.form-header h2 { font-size: 1.3rem; font-weight: 700; }
+.form-group { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1.2rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+label { font-size: .875rem; font-weight: 500; }
+.required { color: #e03131; }
+input, select, textarea {
+  padding: .5rem .75rem; border: 1px solid #dee2e6;
+  border-radius: 8px; font-size: .875rem; font-family: inherit;
+  transition: border-color .15s;
+  &:focus { outline: none; border-color: #3b5bdb; box-shadow: 0 0 0 3px rgba(59,91,219,.1); }
+}
+textarea { resize: vertical; }
+.error { font-size: .78rem; color: #e03131; }
+.form-actions { display: flex; gap: 1rem; justify-content: flex-end; padding-top: .5rem; }
+@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }

@@ -1,0 +1,17 @@
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.csproj.AssemblyReference.cache
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.AssemblyInfoInputs.cache
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.AssemblyInfo.cs
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Infrastructure.deps.json
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Infrastructure.dll
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Infrastructure.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Application.dll
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Domain.dll
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Application.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\bin\Debug\net10.0\BugManagement.Domain.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManag.40917395.Up2Date
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.dll
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\refint\BugManagement.Infrastructure.dll
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\BugManagement.Infrastructure.pdb
+E:\Interview Project\BugManagement\src\BugManagement.Infrastructure\obj\Debug\net10.0\ref\BugManagement.Infrastructure.dll

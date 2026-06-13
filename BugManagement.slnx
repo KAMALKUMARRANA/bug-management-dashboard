@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BugManagement.API/BugManagement.API.csproj" />
+    <Project Path="src/BugManagement.Application/BugManagement.Application.csproj" />
+    <Project Path="src/BugManagement.Domain/BugManagement.Domain.csproj" />
+    <Project Path="src/BugManagement.Infrastructure/BugManagement.Infrastructure.csproj" />
+  </Folder>
+</Solution>

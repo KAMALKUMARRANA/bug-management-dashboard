@@ -1,0 +1,25 @@
+.navbar {
+  background: #fff; border-bottom: 1px solid #e2e6ea;
+  padding: 0 2rem; height: 60px;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+.nav-brand { font-weight: 700; font-size: 1.1rem; text-decoration: none; color: #1a1d23; }
+.nav-links { display: flex; align-items: center; gap: 1.5rem; }
+.nav-links a { text-decoration: none; color: #6c757d; font-size: .9rem; transition: color .15s; }
+.nav-links a.active { color: #3b5bdb; font-weight: 600; }
+.main-content { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+.toast-container {
+  position: fixed; bottom: 1.5rem; right: 1.5rem;
+  display: flex; flex-direction: column; gap: .5rem; z-index: 9999;
+}
+.toast {
+  padding: .75rem 1.25rem; border-radius: 8px; font-size: .875rem;
+  cursor: pointer; min-width: 250px; max-width: 350px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.15); animation: slideIn .2s ease;
+}
+.toast--success { background: #2f9e44; color: #fff; }
+.toast--error   { background: #e03131; color: #fff; }
+.toast--info    { background: #3b5bdb; color: #fff; }
+@keyframes slideIn { from { transform: translateX(110%); opacity: 0; } to { transform: none; opacity: 1; } }

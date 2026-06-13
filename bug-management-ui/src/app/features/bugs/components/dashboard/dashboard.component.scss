@@ -1,0 +1,44 @@
+.dashboard {
+  padding: 1rem 0;
+}
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  h1 { font-size: 1.6rem; font-weight: 700; }
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e2e6ea;
+  border-radius: 10px;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+  transition: transform .15s, box-shadow .15s;
+  &:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.1); }
+}
+.total-card    { border-top: 4px solid #3b5bdb; }
+.card--open    { border-top: 4px solid #e03131; }
+.card--wip     { border-top: 4px solid #1971c2; }
+.card--hold    { border-top: 4px solid #e67700; }
+.card--closed  { border-top: 4px solid #2f9e44; }
+.card--rejected{ border-top: 4px solid #495057; }
+.card-icon  { font-size: 1.5rem; }
+.card-count { font-size: 2.2rem; font-weight: 700; }
+.card-label { font-size: .8rem; color: #6c757d; text-align: center; }
+.skeleton   { min-height: 120px; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%,100%{background:#eee} 50%{background:#e0e0e0} }
+.section-link {
+  h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; }
+}
+.action-links { display: flex; gap: 1rem; flex-wrap: wrap; }
